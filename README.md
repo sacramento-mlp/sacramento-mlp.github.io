@@ -23,6 +23,6 @@ npm run dev
 
 ## Notas
 - O website é um portfólio e montra informativa; não processa pagamentos.
-- Os produtos estão em desenvolvimento, sem vendas ativas.
+- Os projetos de software continuam em desenvolvimento; os três kits digitais independentes estão disponíveis no Gumroad, com checkout e entrega externos.
 - Não colocar código privado, segredos ou chaves de licença neste repositório.
 - O currículo e a biografia detalhada aguardam validação do autor.
